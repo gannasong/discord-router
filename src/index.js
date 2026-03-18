@@ -58,7 +58,7 @@ client.on('messageCreate', async (message) => {
   }
 });
 
-client.once('ready', () => {
+client.once('clientReady', () => {
   console.log(`[relay] online as ${client.user.tag}, watching ${CHANNEL_IDS.size} channel(s)`);
 });
 
